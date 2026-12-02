@@ -1,0 +1,13 @@
+# Só os arquivos do site vão para o GitHub
+app.html
+montar.js
+check.js
+Instalar no computador.ps1
+COMO AUMENTAR O BANCO.md
+.claude/
+
+# Cofre: questões abertas, chave e senha ficam só neste computador
+dados/
+chave-conteudo.key
+cofre.json
+definir-senha.js
